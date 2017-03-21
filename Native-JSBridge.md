@@ -5,11 +5,13 @@
     > input: url address e.g. 'http://m.baidu.com'
 - GetUserInfo
     > input: N/A
+
     > output: userinfo
 - PlayMusic
     > input: work-id
 - UploadImage
     > input: N/A
+
     > output: imageurl
 
 
