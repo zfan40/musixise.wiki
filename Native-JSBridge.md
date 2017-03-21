@@ -1,4 +1,4 @@
-** Plugin: **
+**Plugin:**
 - MusicDeviceMIDIEvent
     > input: data e.g. [144,60,70,0] //midi 144,60,70, with delay of 0
 - EnterStage (need replace name as openWebView)
@@ -17,4 +17,4 @@
 
 
 
-** Scheme: **
+**Scheme:**
