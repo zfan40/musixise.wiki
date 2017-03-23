@@ -1,7 +1,7 @@
 **Plugin:**
 - MusicDeviceMIDIEvent
     > input: data e.g. [144,60,70,0] //midi 144,60,70, with delay of 0
-- EnterStage (need replace name as openWebView)
+- EnterStage (need replace name as OpenWebView)
     > input: url address e.g. 'http://m.baidu.com'
 - GetUserInfo
     > input: N/A
