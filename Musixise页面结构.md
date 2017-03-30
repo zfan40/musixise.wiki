@@ -18,11 +18,11 @@
 ## m.musixise.com/stage/24
   * 某音乐人演出页面
 
-## m.musixise.com/musixiser-detail／40
-  * 音乐人详情页
+## m.musixise.com/musixiser-detail／:musixser-id
+  * 音乐人详情页 (e.g. 40)
 
-## m.musixise.com/work-update／29
-  * 更新作品信息
+## m.musixise.com/work-update／:work-id
+  * 更新作品信息 (e.g.29)
 
-## m.musixise.com/favorite/id
+## m.musixise.com/favorite/:user-id
   * 用户的收藏页（注意id是自己）
