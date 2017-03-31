@@ -14,9 +14,8 @@
 - api/work/updateStatus/{id}  更新作品状态 0remove 1public 2 private
 
 **收藏作品 favorite**
-- api/favorite/addWork        收藏一个作品
-- api/favorite/delWork/{id}   取消收藏
-- api/favorite/getWorkList    获取作品收藏列表
+- api/favorite/addWork        收藏一个作品 (status,workId 其中status代表收藏还是取消收藏)
+- api/favorite/getWorkList/:uid    获取作品收藏列表
 
 **关注接口 follow**
 - api/follow/add  关注
