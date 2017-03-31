@@ -21,7 +21,8 @@
 **关注接口 follow**
 - api/follow/add  关注
 - api/follow/del    取消关注
-
+  - new => api/followers/:uid
+  - new => api/followings/:uid 
 **图片上传 picture**
 - api/picture/uploadPic  上传图片
 
