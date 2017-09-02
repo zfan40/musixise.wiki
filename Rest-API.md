@@ -19,8 +19,10 @@
 - api/favorite/getWorkList/:uid    获取作品收藏列表
 
 **关注接口 follow**
-- api/follow/add  关注
-- api/follow/del    取消关注
+- api/follow/add
+follow的时候 0是follow 1是unfollow
+返回的musixiser的时候 1是follow状态 0是未follow状态
+
   - new => api/follow/followers/:uid   获取某人的关注者列表
   - new => api/follow/followings/:uid   获取某人关注的列表
 
